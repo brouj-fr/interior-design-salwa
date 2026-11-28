@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المشروع التراكمي (1-4) — ورق الرسم البياني</title>
+  <link rel="stylesheet" href="assets/css/plan.css">
+</head>
+<body>
+  <header class="topbar no-print">
+    <a class='brand' href='/'>
+      <img class="mark-logo" src="assets/img/logo.png" width="36" height="37" alt="ثانوية سلوى بنات">
+      <span class="name">التصميم الداخلي</span>
+      <span class="tag">DES101</span>
+    </a>
+    <div class="top-actions">
+      <a class='pill' href='/plan'>خطة توزيع المنهج</a>
+      <a class='pill' href='/'>العودة إلى الواجهة</a>
+    </div>
+  </header>
+
+  <header class="chapter-head no-print">
+    <p class="kicker">الفصل الدراسي الأول · <span class="ltr">2026/2027</span> · المشروع التراكمي <span class="ltr">(1-4)</span></p>
+    <h1>المشروع التراكمي (1-4) — ورق الرسم البياني</h1>
+    <p class="page-mark">فراغ سكني واحد يُبنى على سبع مراحل، مرحلة في كل أسبوع ورد في الخطة. يُحدد مقاس الفراغ ومقياس الرسم مع المعلمة (يُقترح <span class="ltr">1:50</span> ما لم يُتفق على غيره).</p>
+  </header>
+
+  <section class="section no-print" id="brief">
+    <h2>مراحل المشروع</h2>
+    <p class="sec-lead">علّمي المرحلة بعد إنجازها على ورق الرسم. ثم اطبعي ورقة المرحلة — شبكة المربعات الصغيرة <span class="ltr">5</span> مم، والكبيرة <span class="ltr">1</span> سم — وأكملي الرسم بقلم الرصاص وفق خطوات الكتاب.</p>
+    <div class="stages" id="stage-list"></div>
+    <div class="actions">
+      <button type="button" class="pill is-solid" id="print-all">اطبعي أوراق المراحل السبع</button>
+      <a class='pill' href='/plan'>العودة إلى خطة المنهج</a>
+    </div>
+  </section>
+
+  <section class="section" id="sheets"></section>
+
+  <nav class="chapter-nav no-print" aria-label="فصول الكتاب">
+    <span>دروس الكتاب:</span>
+    <a href='/chapters/history-intro'><i class="ltr">1</i> مقدمة وتاريخ التصميم الداخلي</a>
+    <a href='/chapters/design-elements'><i class="ltr">2</i> عناصر التصميم الداخلي</a>
+    <a href='/chapters/principles'><i class="ltr">3</i> مبادئ التصميم الداخلي</a>
+    <a href='/chapters/finishes'><i class="ltr">4</i> المواد والخامات في التشطيب</a>
+    <a href='/chapters/color'><i class="ltr">5</i> اللون في التصميم الداخلي</a>
+    <a href='/chapters/styles'><i class="ltr">6</i> أنماط التصميم الداخلي</a>
+    <a href='/chapters/kuwaiti-heritage'><i class="ltr">7</i> التراث الكويتي والتصميم الداخلي</a>
+    <a href='/chapters/space-planning'><i class="ltr">8</i> توزيع الفراغ وتحليل المساحات</a>
+    <a href='/chapters/plans'><i class="ltr">9</i> قراءة ورسم المخططات</a>
+    <a href='/chapters/furniture-symbols'><i class="ltr">10</i> رموز الأثاث</a>
+    <a href='/plan'>خطة توزيع المنهج</a>
+    <a aria-current='page' href='/project'>المشروع التراكمي</a>
+    <a href='/'>الصفحة الرئيسية</a>
+  </nav>
+
+  <footer class="site-foot no-print">
+    <img src="assets/img/logo.png" width="48" height="49" alt="ثانوية سلوى بنات">
+    <p><span>منهج المسارات</span> · <span>إعداد أ. بروج م. شعيب</span></p>
+  </footer>
+
+  <script>
+  (function () {
+    var KEY = "des101-project-14";
+    var stages = [
+      {
+        id: "stage-1",
+        title: "الحدود الخارجية وسماكة الجدران",
+        dates: "من 11 إلى 15 أكتوبر 2026",
+        week: "الأسبوع 5 · الوحدة الأولى · الدرس الرابع",
+        steps: [
+          "اتفقي مع المعلمة على مقاس الفراغ السكني وعلى مقياس الرسم (مثل 1:50).",
+          "ارسمي الحدود الخارجية للغرفة على شبكة المربعات بخطوط مستقيمة وزوايا قائمة.",
+          "حددي سماكة الجدران بخطين متوازيين؛ في المخطط المعماري يُمثَّل الجدار عادةً بسمك يقارب 20 سم وفق المقياس المتفق عليه.",
+          "اكتبي الأبعاد الخارجية على المخطط، وراجعي استقامة الخطوط قبل الانتقال إلى المرحلة التالية."
+        ]
+      },
+      {
+        id: "stage-2",
+        title: "الأبواب والنوافذ",
+        dates: "من 18 إلى 22 أكتوبر 2026",
+        week: "الأسبوع 6 · الوحدة الأولى · الدرس الخامس",
+        steps: [
+          "أضيفي إلى المخطط السابق رموز الأبواب برقم مثل D1، مع قوس اتجاه الفتح ومكان المفصلة.",
+          "أضيفي رموز النوافذ مثل W1 أو W2، وبيّني عرض الفتحة وارتفاع العتبة عن الأرض إن طُلب.",
+          "تأكدي من أن الباب لا يتعارض مع جدار أو قطعة سيُرسم أثاثها لاحقاً، وأن مسار الدخول واضح.",
+          "أبقي الحدود الخارجية وسماكة الجدران كما رُسمت في المرحلة الأولى."
+        ]
+      },
+      {
+        id: "stage-3",
+        title: "توزيع الأثاث ومسارات الحركة",
+        dates: "من 25 إلى 29 أكتوبر 2026",
+        week: "الأسبوع 7 · الوحدة الأولى · الدرس السادس",
+        steps: [
+          "وزّعي وحدات الأثاث الأساسية برموزها المبسطة (السرير، الأريكة، الطاولة، الدولاب، وغيرها بحسب وظيفة الفراغ).",
+          "راعِي أسس التوزيع: عدم ازدحام الفراغ، وترك مسافات كافية بين القطع وفق قياسات الكتاب.",
+          "ارسمي مسار الحركة داخل الفراغ بخط واضح، وتأكدي من أن الممر يتسع للحركة المريحة (نحو 90 سم ما لم تحدد المعلمة غير ذلك).",
+          "راجعي علاقة الأثاث بنقاط الأبواب والنوافذ وبمصدر الضوء الطبيعي."
+        ]
+      },
+      {
+        id: "stage-4",
+        title: "اختيار النمط",
+        dates: "من 1 إلى 5 نوفمبر 2026",
+        week: "الأسبوع 8 · الوحدة الثانية · الدرس الأول",
+        steps: [
+          "اختاري نمطاً مناسباً للفراغ من أنماط الكتاب: التقليدي (الكلاسيكي)، الحديث، المعاصر، الصناعي، الإسلامي، العضوي، البوهيمي، أو آرت ديكو.",
+          "اكتبي اسم النمط في الخانة المخصصة أسفل الشبكة، ولخّصي ثلاث خصائص له (الألوان، والأثاث، والخامات).",
+          "أشيري على المخطط إلى قرار واحد يظهر النمط (شكل قطعة أثاث أو توزيع معين) دون محو مراحل الرسم السابقة."
+        ]
+      },
+      {
+        id: "stage-5",
+        title: "المجموعة اللونية",
+        dates: "من 22 إلى 26 نوفمبر 2026",
+        week: "الأسبوع 11 · الوحدة الثانية · الدرس الرابع",
+        steps: [
+          "حددي المجموعة اللونية للفراغ مستعينةً بعجلة الألوان والعلاقات اللونية (متكاملة، أو متجاورة، أو ثلاثية، بحسب اختيارك).",
+          "وزّعي الألوان وفق قاعدة ستين وثلاثين وعشرة إن ناسبت الفراغ: اللون السائد، ثم المساند، ثم لون التأكيد.",
+          "راعِي التأثير النفسي للألوان (الدفء والبرودة، وتوسيع الفراغ أو تضييقه) وسجّلي سبب اختيارك باختصار.",
+          "لوّني مفتاحاً صغيراً بجانب المخطط دون طمس خطوط الجدران والرموز."
+        ]
+      },
+      {
+        id: "stage-6",
+        title: "مواد الأرضيات",
+        dates: "من 29 نوفمبر إلى 3 ديسمبر 2026",
+        week: "الأسبوع 12 · الوحدة الثانية · الدرس الخامس",
+        steps: [
+          "اختاري خامة الأرضية المناسبة للفراغ (مثل السيراميك أو الباركيه أو السجاد أو الرخام) وفق وظيفة الغرفة والنمط المختار.",
+          "ارسمي رمز الأرضية المعتمد في المخططات داخل حدود الفراغ، أو في جزء منه مع مفتاح يوضح اسم الخامة.",
+          "اذكري في الخانة سبب الاختيار: المتانة، أو سهولة التنظيف، أو ملاءمة النمط واللون."
+        ]
+      },
+      {
+        id: "stage-7",
+        title: "توزيع الإضاءة",
+        dates: "من 6 إلى 10 ديسمبر 2026",
+        week: "الأسبوع 13 · الوحدة الثانية · الدرس السادس",
+        steps: [
+          "حددي أنواع الإضاءة المستخدمة: العامة، والوظيفية، والتجميلية، والطبيعية (النوافذ).",
+          "ثبّتي أماكن الإضاءة على المخطط برموز واضحة، ويمكنك الاستعانة بورقة شفافة فوق المخطط كما ورد في الخطة.",
+          "رابِطي الإضاءة الوظيفية بمناطق العمل (قراءة، أو تحضير، أو مرآة)، والعامة بتوزيع متزن في الفراغ.",
+          "راجعي المشروع كاملاً: الجدران، والفتحات، والأثاث والمسارات، والنمط، والألوان، والأرضية، والإضاءة."
+        ]
+      }
+    ];
+
+    function load() {
+      try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; }
+    }
+    function save(state) { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+    var state = load();
+    var list = document.getElementById("stage-list");
+    var sheets = document.getElementById("sheets");
+    var fragList = document.createDocumentFragment();
+    var fragSheets = document.createDocumentFragment();
+
+    stages.forEach(function (s, i) {
+      var n = i + 1;
+      var lab = document.createElement("label");
+      lab.className = "stage-check";
+      lab.setAttribute("for", "chk-" + s.id);
+      lab.innerHTML = '<input type="checkbox" id="chk-' + s.id + '"' + (state[s.id] ? " checked" : "") + '>' +
+        '<div><div class="st-label">المرحلة <span class="ltr">' + n + '</span>: ' + s.title + '</div>' +
+        '<div class="st-meta">' + s.week + ' — ' + s.dates + '</div></div>';
+      fragList.appendChild(lab);
+
+      var steps = s.steps.map(function (t) { return "<li>" + t + "</li>"; }).join("");
+      var art = document.createElement("article");
+      art.className = "proj-sheet";
+      art.id = s.id;
+      art.innerHTML =
+        '<div class="ph">' +
+          '<div class="k">المشروع التراكمي <span class="ltr">(1-4)</span> — مدخل إلى التصميم الداخلي · DES101</div>' +
+          '<div class="k">' + s.dates + '</div>' +
+          '<h3>المرحلة <span class="ltr">' + n + '</span> من <span class="ltr">7</span>: ' + s.title + '</h3>' +
+        '</div>' +
+        '<div class="proj-meta">' +
+          '<span>الاسم: </span><span>الصف / الشعبة: </span><span>مقياس الرسم: </span>' +
+        '</div>' +
+        '<div class="proj-instr"><p>' + s.week + '</p><ol>' + steps + '</ol></div>' +
+        '<div class="graph" role="img" aria-label="ورق رسم بياني: مربع صغير خمسة مليمترات ومربع كبير سنتيمتر واحد"></div>' +
+        '<div class="proj-foot">' +
+          '<span>كل مربع كبير = 1 سم على الورق. يُحدَّد ما يقابله في الواقع بحسب مقياس الرسم المتفق عليه مع المعلمة.</span>' +
+          '<span>إعداد: أ. بروج م. شعيب — ثانوية سلوى - نظام المسارات</span>' +
+        '</div>' +
+        '<p class="sheet-print no-print"><button type="button" class="pill" data-print="' + s.id + '">اطبعي هذه المرحلة</button></p>';
+      fragSheets.appendChild(art);
+    });
+
+    list.appendChild(fragList);
+    sheets.appendChild(fragSheets);
+
+    list.addEventListener("change", function (e) {
+      var t = e.target;
+      if (t && t.id && t.id.indexOf("chk-") === 0) {
+        state[t.id.slice(4)] = !!t.checked;
+        save(state);
+      }
+    });
+
+    document.getElementById("print-all").addEventListener("click", function () { window.print(); });
+    sheets.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-print]");
+      if (!btn) return;
+      var id = btn.getAttribute("data-print");
+      document.querySelectorAll(".proj-sheet").forEach(function (el) {
+        if (el.id !== id) el.classList.add("no-print");
+      });
+      window.print();
+      document.querySelectorAll(".proj-sheet.no-print").forEach(function (el) { el.classList.remove("no-print"); });
+    });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قراءة ورسم المخططات — التصميم الداخلي</title>
+  <link rel="stylesheet" href="../assets/css/heritage.css">
+  <link rel="stylesheet" href="../assets/css/history.css">
+  <link rel="stylesheet" href="../assets/css/elements.css">
+  <link rel="stylesheet" href="../assets/css/chapter.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class='brand' href='/'>
+      <img class="mark-logo" src="../assets/img/logo.png" width="36" height="37" alt="ثانوية سلوى بنات">
+      <span class="name">التصميم الداخلي</span>
+      <span class="tag">DES101</span>
+    </a>
+    <a class='pill' href='/'>العودة إلى الواجهة</a>
+  </header>
+
+  <header class="chapter-head">
+    <p class="kicker">الفصل التاسع · <span class="ltr">DES101</span> · ص <span class="ltr">123 - 133</span></p>
+    <h1>قراءة ورسم المخططات</h1>
+    <p class="page-mark">من كتاب التصميم الداخلي — ثانوية سلوى · نظام المسارات</p>
+  </header>
+
+  <nav class="toc" aria-label="أقسام الدرس">
+    <a href="#explain">شرح الدرس</a>
+    <a href="#sim">محاكاة</a>
+    <a href="#activity">نشاط تفاعلي</a>
+    <a href="#quiz">أسئلة واختبار</a>
+    <a href="#summary">ملخص</a>
+    <a href="#worksheet">ورقة عمل</a>
+  </nav>
+
+  <section class="section" id="explain">
+    <h2>شرح الدرس</h2>
+
+    <p class="sec-lead">قراءة ورسم المخططات في التصميم الداخلي: المخطط وأهميته، أنواع المخططات، كيف نقرأ المخطط، ورموز الأبواب والنوافذ والأرضيات.</p>
+    <div class="toc-cards" style="--n:6"><a href="#pl-what"><img src="../assets/plans/book/plan-bw.jpg" alt=""><span><i class="ltr">1</i>ما هو المخطط</span></a><a href="#pl-types"><img src="../assets/plans/book/plan-render.jpg" alt=""><span><i class="ltr">2</i>أنواع المخططات</span></a><a href="#pl-read"><img src="../assets/plans/book/plan-drawing.jpg" alt=""><span><i class="ltr">3</i>كيف نقرأ المخطط</span></a><a href="#pl-doors"><img src="../assets/plans/book/door-swing.jpg" alt=""><span><i class="ltr">4</i>رموز الأبواب</span></a><a href="#pl-win"><img src="../assets/plans/book/window-height.jpg" alt=""><span><i class="ltr">5</i>رموز النوافذ</span></a><a href="#pl-floor"><img src="../assets/space/art/plan-empty.jpg" alt=""><span><i class="ltr">6</i>رموز الأرضيات</span></a></div>
+
+    <div class="el-block" id="pl-what">
+      <div class="el-head"><span class="num ltr">1</span><h3>قراءة المخططات في التصميم الداخلي</h3><span class="pg">ص <span class="ltr">125</span></span></div>
+      <p class="book-def"><b>ما هو المخطط في التصميم الداخلي؟</b> المخطط هو تمثيل مرسوم لفراغ داخلي يُرسم من منظور علوي (<span class='ltr'>Top View</span>)، ويُستخدم لتوضيح الجدران، النوافذ، الأبواب، الأثاث، الإضاءة، نقاط الكهرباء، والأبعاد بدقة، ويُعد المرجع الأساسي للمصمم والفنيين أثناء التنفيذ.</p>
+      <div class="fig-side">
+        <div><div class="panel"><h4>أهمية قراءة المخططات</h4><ul><li>فهم التوزيع الصحيح للأثاث والفراغات</li><li>معرفة الأبعاد والمسافات بين العناصر</li><li>تحليل نقاط القوة والضعف قبل التنفيذ</li></ul></div>
+          <p class="note-band">فهم المخططات الهندسية أمر أساسي في مجال التصميم الداخلي، تستخدم المخططات لتوضيح تفاصيل التصميم وتوجيه عملية التنفيذ.</p></div>
+        <div class="tiles two" style="margin:0"><figure class="tile"><img src="../assets/plans/book/plan-bw.jpg" alt="مخطط معماري بالأبيض والأسود من الكتاب"><figcaption><div class="term">مخطط بالخطوط <span class="en">Plan</span></div></figcaption></figure><figure class="tile"><img src="../assets/plans/book/plan-render.jpg" alt="مخطط ملون بالأثاث والتشطيبات من الكتاب"><figcaption><div class="term">مخطط ملون <span class="en">Rendered plan</span></div></figcaption></figure></div>
+      </div>
+
+    <div class="wipe-block">
+      <h3>من المخطط المرسوم إلى الفراغ الحقيقي</h3>
+      <div class="wipe" data-wipe id="wipe-plan">
+        <div class="wipe-frame">
+          <img class="wipe-after" src="../assets/space/art/plan-good.jpg" alt="منظور علوي للغرفة نفسها بعد التنفيذ">
+          <img class="wipe-before" src="../assets/plans/art/plan-cad.jpg" alt="مخطط هندسي بالخطوط لغرفة معيشة">
+          <div class="notes notes-before" style="top:8%;right:3%"><div class="note">جدران بخطين متوازيين وسمك 20 سم</div><div class="note">رمز باب مفصلي D1 ونافذة W2</div><div class="note">خطوط أبعاد خارجية ورموز الأثاث</div></div>
+          <div class="notes notes-after" style="top:8%;left:3%"><div class="note">الفراغ بعد التنفيذ كما في المخطط</div><div class="note">الأثاث في المواقع نفسها</div><div class="note">أرضية خشبية (باركيه)</div></div>
+          <div class="wipe-handle" aria-hidden="true"><div class="wipe-knob">↔</div></div>
+        </div>
+      </div>
+      <div class="wipe-caption"><span class="bad">قبل: المخطط</span><span>اسحبي الخط للمقارنة</span><span class="good">بعد: التنفيذ</span></div>
+      <div class="wipe-mobile-notes">
+        <div class="note js-before-note" style="border-right:4px solid #b42318;margin-top:8px">جدران بخطين متوازيين وسمك 20 سم — رمز باب مفصلي D1 ونافذة W2 — خطوط أبعاد خارجية ورموز الأثاث</div>
+        <div class="note js-after-note" style="border-right:4px solid #1a1a1a;margin-top:8px">الفراغ بعد التنفيذ كما في المخطط — الأثاث في المواقع نفسها — أرضية خشبية (باركيه)</div>
+      </div>
+    </div>
+    </div>
+
+    <div class="el-block" id="pl-types">
+      <div class="el-head"><span class="num ltr">2</span><h3>أنواع المخططات</h3><span class="pg">ص <span class="ltr">125 - 127</span></span></div>
+      <h4 class="sub-h" style="margin:0 0 6px">المخطط المعماري</h4>
+      <p>هي مخططات فنية تُستخدم لعرض تصميم المبنى أو الفراغ الداخلي بشكل دقيق ومنظم، وتشمل ما يلي:</p>
+      <table class="btable"><thead><tr><th>العنصر</th><th>الوصف</th></tr></thead><tbody><tr><td data-l="العنصر">توزيع المساحات</td><td data-l="الوصف">توضح كيفية تقسيم الأرضيات إلى غرف وممرات ومناطق استخدام مختلفة.</td></tr><tr><td data-l="العنصر">مواقع الأبواب</td><td data-l="الوصف">تحدد مكان كل باب ونوعه واتجاه فتحه.</td></tr><tr><td data-l="العنصر">مواقع النوافذ</td><td data-l="الوصف">تُظهر موقع النوافذ وأبعادها وارتفاعها عن الأرض.</td></tr><tr><td data-l="العنصر">تفاصيل التشطيبات</td><td data-l="الوصف">تشمل المواد المستخدمة في الأرضيات، الجدران، الأسقف، والألوان المقترحة.</td></tr><tr><td data-l="العنصر">رموز الأثاث</td><td data-l="الوصف">توضح وضعية قطع الأثاث مثل الأسرة، الطاولات، المقاعد لتساعد في تنظيم الفراغ.</td></tr></tbody></table>
+      <h4 class="sub-h">المخطط الإنشائي</h4>
+      <p>هي مخططات فنية توضح التفاصيل الهيكلية للمبنى، وتُستخدم في تنفيذ أعمال البناء بدقة وفقاً للمعايير الهندسية.</p>
+      <table class="btable"><thead><tr><th>العنصر</th><th>الوصف</th></tr></thead><tbody><tr><td data-l="العنصر">الأعمدة <span class='ltr'>(Columns)</span></td><td data-l="الوصف">عناصر رأسية تنقل الأحمال من السقف إلى الأساسات، وتُحدد مواقعها وأبعادها.</td></tr><tr><td data-l="العنصر">الجسور <span class='ltr'>(Beams)</span></td><td data-l="الوصف">عناصر أفقية تربط الأعمدة ببعضها، وتدعم الأسقف.</td></tr><tr><td data-l="العنصر">الأساسات <span class='ltr'>(Foundations)</span></td><td data-l="الوصف">القاعدة التي يُبنى عليها المبنى، وتتحمل الوزن الكلي وتنقله إلى التربة.</td></tr><tr><td data-l="العنصر">السقوف الإنشائية</td><td data-l="الوصف">توضح نوع البلاطات (مثل الهولو بلوك أو المصمتة)، وسماكتها واتجاه التسليح.</td></tr><tr><td data-l="العنصر">تفاصيل التسليح</td><td data-l="الوصف">تُظهر مواقع حديد التسليح داخل العناصر الخرسانية حسب المواصفات.</td></tr></tbody></table>
+      <h4 class="sub-h">المخطط الكهربائي والميكانيكي</h4>
+      <p>تُستخدم لتوضيح جميع الأنظمة الفنية في المبنى، التي تُعنى بالكهرباء والتكييف والتهوية والصرف وغيرها.</p>
+      <table class="btable"><thead><tr><th>العنصر</th><th>الوصف</th></tr></thead><tbody><tr><td data-l="العنصر">التمديدات الكهربائية</td><td data-l="الوصف">توضح مواقع المفاتيح، المقابس، نقاط الإضاءة، ومسارات الأسلاك داخل الجدران أو الأسقف.</td></tr><tr><td data-l="العنصر">لوحات التوزيع الكهربائية</td><td data-l="الوصف">تُبين مواقع لوحات الكهرباء الرئيسية والفرعية وأحمال كل دائرة.</td></tr><tr><td data-l="العنصر">أنظمة التكييف</td><td data-l="الوصف">توضح مواقع وحدات التكييف (الداخلية والخارجية) ومسارات مجاري الهواء (الدكتات).</td></tr><tr><td data-l="العنصر">التهوية</td><td data-l="الوصف">تُظهر فتحات التهوية الطبيعية أو الميكانيكية، مثل مراوح الشفط ومداخل ومخارج الهواء.</td></tr><tr><td data-l="العنصر">أنظمة الصرف والمياه (عند الحاجة)</td><td data-l="الوصف">توضح مواقع الأنابيب، المغاسل، المراحيض، والخزانات (ضمن الرسومات الميكانيكية).</td></tr></tbody></table>
+    </div>
+
+    <div class="el-block" id="pl-read">
+      <div class="el-head"><span class="num ltr">3</span><h3>كيف نقرأ المخطط الداخلي</h3><span class="pg">ص <span class="ltr">128</span></span></div>
+      <div class="fig-side">
+        <table class="btable"><thead><tr><th>العنصر</th><th>التفاصيل</th></tr></thead><tbody><tr><td data-l="العنصر">رسم الجدار</td><td data-l="التفاصيل">يُرسم بخطين متوازيين، يمثلان وجهي الجدار (الداخل والخارج) والمسافة بين الخطين تساوي سُمك الجدار مثلاً 20 سم أو حسب نوع الجدار.</td></tr><tr><td data-l="العنصر">تحديد الفتحات</td><td data-l="التفاصيل">تُترك فراغات بين الخطين أو تُستخدم رموز هندسية لتوضيح مكان الباب أو النافذة، بجانب كل فتحة عادةً يُكتب المقاس (العرض × الارتفاع).</td></tr><tr><td data-l="العنصر">قياسات الجدران</td><td data-l="التفاصيل">يتم وضع أبعاد الجدران على المخطط، من خلال خطوط أبعاد خارجية توضح طول وعرض كل جدار.</td></tr><tr><td data-l="العنصر">الأركان والزوايا</td><td data-l="التفاصيل">تُرسم الزوايا بدقة 90 درجة أو حسب التصميم (مثلاً في التصاميم العضوية أو الحديثة قد تختلف الزوايا).</td></tr><tr><td data-l="العنصر">أنواع الجدران</td><td data-l="التفاصيل">جدار خارجي: عازل ومتين، غالباً أسمك. جدار داخلي: يقسم المساحات، عادة أضعف.</td></tr></tbody></table>
+        <figure class="svg-card"><svg class="tech" viewBox="0 0 520 300" role="img" aria-label="رسم جدار بخطين متوازيين مع خطوط الأبعاد وزاوية قائمة">
+  <defs><pattern id="pw" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#6b6152" stroke-width="1.2"/></pattern></defs>
+  <path d="M60 70 H460 V260 H420 V110 H60 Z" fill="url(#pw)" stroke="#1a1a1a" stroke-width="2.4"/>
+  <rect x="210" y="70" width="90" height="40" fill="#fbf8f2"/><line x1="210" y1="70" x2="210" y2="110" class="o"/><line x1="300" y1="70" x2="300" y2="110" class="o"/>
+  <line x1="210" y1="86" x2="300" y2="86" class="o"/><line x1="210" y1="94" x2="300" y2="94" class="o"/>
+  <line x1="60" y1="38" x2="460" y2="38" class="d"/><line x1="60" y1="28" x2="60" y2="48" class="d"/><line x1="460" y1="28" x2="460" y2="48" class="d"/>
+  <text x="260" y="30" class="dt" text-anchor="middle">طول الجدار</text>
+  <line x1="490" y1="70" x2="490" y2="110" class="d"/><line x1="480" y1="70" x2="500" y2="70" class="d"/><line x1="480" y1="110" x2="500" y2="110" class="d"/>
+  <text x="482" y="140" class="dt" text-anchor="middle">&#x2066;20&#x2069; سم</text>
+  <path d="M420 140 h-22 v-30" fill="none" stroke="#b5651d" stroke-width="2"/><text x="376" y="150" class="cap" text-anchor="middle">&#x2066;90&#x2069;°</text>
+  <text x="255" y="135" class="cap" text-anchor="middle">فتحة نافذة: &#x2066;W1&#x2069;</text>
+  <text x="140" y="96" class="cap" text-anchor="middle" fill="#fff">خطان متوازيان</text>
+</svg><figcaption>رسم فني: الجدار بخطين متوازيين، فتحة، خط أبعاد خارجي، وزاوية قائمة</figcaption></figure>
+      </div>
+      <figure class="fig contain"><img src="../assets/plans/book/plan-drawing.jpg" alt="مخطط مرسوم يدوياً لفراغ داخلي من الكتاب" style="max-height:420px"><figcaption>مخطط مرسوم لفراغ داخلي (من الكتاب)</figcaption></figure>
+    </div>
+
+    <div class="el-block" id="pl-doors">
+      <div class="el-head"><span class="num ltr">4</span><h3>رسم الرموز ودلالاتها: الأبواب</h3><span class="pg">ص <span class="ltr">129 - 130</span></span></div>
+      <div class="fig-side">
+        <div class="panel"><h4>1. الأبواب</h4><ul><li>رسم الباب كخط متصل يمثل الحائط، مع قوس يمثل اتجاه الفتح.</li><li>القوس يوضح زاوية الفتح (عادة 90 درجة).</li><li>الخط الذي يمثل الباب نفسه متصل بالحائط من طرف ويفتح في الجهة الأخرى.</li></ul></div>
+        <figure class="fig contain"><img src="../assets/plans/book/door-swing.jpg" alt="أمثلة صحيحة وخاطئة لاتجاه فتح الأبواب" style="max-height:320px"><figcaption>اتجاه فتح الباب: صحيح وخطأ (من الكتاب)</figcaption></figure>
+      </div>
+      <h4 class="sub-h">أمثلة على رموز الأبواب</h4>
+      <table class="btable symtable stack"><thead><tr><th>نوع الباب</th><th>الرمز</th><th>الرمز في المخطط</th><th>ملاحظات</th></tr></thead><tbody><tr><td data-l="نوع الباب">باب مفصلي <span class='en'>(Swing Door)</span></td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><rect x="30" y="0" width="4" height="56" class="s-l"/><path d="M34 0 A56 56 0 0 1 90 56" class="s-a"/></svg></td><td data-l="الرمز في المخطط">قوس بزاوية 90° مع مستطيل يمثل لوح الباب</td><td data-l="ملاحظات">يُستخدم في معظم الغرف الداخلية</td></tr><tr><td data-l="نوع الباب">باب مزدوج <span class='en'>(Double Door)</span></td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><rect x="30" y="26" width="3" height="30" class="s-l"/><rect x="87" y="26" width="3" height="30" class="s-l"/><path d="M33 26 A30 30 0 0 1 60 56" class="s-a"/><path d="M87 26 A30 30 0 0 0 60 56" class="s-a"/></svg></td><td data-l="الرمز في المخطط">بابين مفصلين يُفتحان باتجاهين متعاكسين</td><td data-l="ملاحظات">يُستخدم في المداخل الكبيرة أو غرف الاستقبال</td></tr><tr><td data-l="نوع الباب">باب جرار <span class='en'>(Sliding Door)</span></td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><line x1="30" y1="58" x2="66" y2="58" class="s-l2"/><line x1="54" y1="62" x2="90" y2="62" class="s-l2"/><path d="M40 44h30 m-7 -5 l7 5 l-7 5" class="s-a2"/></svg></td><td data-l="الرمز في المخطط">خطان متوازيان أحدهما يتحرك على مسار</td><td data-l="ملاحظات">لا يُظهر القوس، بل يُوضع سهم أو مسار الحركة فقط</td></tr><tr><td data-l="نوع الباب">باب أكورديون <span class='en'>(Folding)</span></td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><path d="M30 56 L40 40 L50 56 L60 40 L70 56 L80 40 L90 56" class="s-l2"/></svg></td><td data-l="الرمز في المخطط">عدة خطوط متجاورة تشير إلى الطيات</td><td data-l="ملاحظات">نادر الاستخدام، ويُستخدم في المساحات الصغيرة أو الخزائن</td></tr><tr><td data-l="نوع الباب">باب دوار <span class='en'>(Revolving)</span></td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><line x1="4" y1="35" x2="26" y2="35" class="s-w"/><line x1="94" y1="35" x2="116" y2="35" class="s-w"/><circle cx="60" cy="35" r="32" class="s-a"/><line x1="60" y1="3" x2="60" y2="67" class="s-l2"/><line x1="28" y1="35" x2="92" y2="35" class="s-l2"/></svg></td><td data-l="الرمز في المخطط">دائرة مقسّمة إلى أربعة أقسام</td><td data-l="ملاحظات">يُستخدم غالباً في المداخل العامة الكبيرة</td></tr></tbody></table>
+      <div class="panel"><h4>الاتجاهات والقياسات</h4><ul><li>يُحدد اتجاه الفتح إلى الداخل أو الخارج.</li><li>غالباً يُكتب قياس الباب (مثل 90 سم، 100 سم) بجانبه أو عليه.</li><li>يُستخدم الرمز <span class='ltr'>D</span> للإشارة إلى باب مع رقم مثل: <span class='ltr'>D1</span> = باب داخلي عادي، <span class='ltr'>D2</span> = باب أكبر (باب رئيسي مثلاً).</li></ul></div>
+    </div>
+
+    <div class="el-block" id="pl-win">
+      <div class="el-head"><span class="num ltr">5</span><h3>رسم الرموز ودلالاتها: النوافذ</h3><span class="pg">ص <span class="ltr">130 - 132</span></span></div>
+      <div class="fig-side">
+        <div class="panel"><h4>2. النوافذ</h4><ul><li>رسم النوافذ على الجدار كفراغ داخل الخط الذي يمثل الحائط.</li><li>عادة ما تُظهر النوافذ بخطين متوازيين يمثلان الزجاج أو الإطار.</li><li>توضع في منتصف سمك الجدار (أي داخل الخطين اللذين يمثلان الجدار).</li><li>يُكتب الرمز <span class='ltr'>W</span> بجانبها مع رقم لتحديد نوع النافذة، مثل: <span class='ltr'>W1</span> = نافذة صغيرة، <span class='ltr'>W2</span> = نافذة متوسطة، <span class='ltr'>W3</span> = نافذة كبيرة أو زجاجية.</li></ul></div>
+        <div class="tiles two" style="margin:0"><figure class="tile"><img src="../assets/plans/book/window-height.jpg" alt="واجهة توضح الارتفاع القياسي للنوافذ"><figcaption><div class="term">ارتفاع النافذة <span class="en">Window height</span></div></figcaption></figure><figure class="tile"><img src="../assets/plans/book/window-sizes.jpg" alt="مقاسات نوافذ مختلفة"><figcaption><div class="term">مقاسات النوافذ <span class="en">Window sizes</span></div></figcaption></figure></div>
+      </div>
+      <h4 class="sub-h">أنواع رموز النوافذ الشائعة</h4>
+      <table class="btable symtable stack"><thead><tr><th>نوع النافذة</th><th>شكل النافذة</th><th>الرمز في المخطط</th><th>ملاحظات</th></tr></thead><tbody><tr><td data-l="نوع النافذة">نافذة مفصلية <span class='en'>(Swinging)</span></td><td data-l="شكل النافذة"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="4" y="28" width="112" height="14" class="s-wall"/><rect x="32" y="27" width="56" height="16" class="s-gap"/><line x1="32" y1="33" x2="88" y2="33" class="s-l2"/><line x1="32" y1="37" x2="88" y2="37" class="s-l2"/><path d="M32 28 L32 6 M32 6 A22 22 0 0 1 54 28" class="s-a"/></svg></td><td data-l="الرمز في المخطط">خطان داخل الجدار مع قوس صغير يوضح الفتح</td><td data-l="ملاحظات">تفتح مثل الأبواب وغالباً للخارج</td></tr><tr><td data-l="نوع النافذة">نافذة جرارة <span class='en'>(Sliding)</span></td><td data-l="شكل النافذة"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="4" y="28" width="112" height="14" class="s-wall"/><rect x="32" y="27" width="56" height="16" class="s-gap"/><line x1="32" y1="32" x2="66" y2="32" class="s-l2"/><line x1="54" y1="38" x2="88" y2="38" class="s-l2"/><path d="M40 16h26 m-6 -4 l6 4 l-6 4" class="s-a2"/></svg></td><td data-l="الرمز في المخطط">خطان أو أكثر متوازيان داخل الجدار</td><td data-l="ملاحظات">تُرسم بأسهم صغيرة توضح اتجاه الحركة</td></tr><tr><td data-l="نوع النافذة">نافذة ثابتة <span class='en'>(Fixed)</span></td><td data-l="شكل النافذة"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="4" y="28" width="112" height="14" class="s-wall"/><rect x="32" y="27" width="56" height="16" class="s-gap"/><line x1="32" y1="33" x2="88" y2="33" class="s-l2"/><line x1="32" y1="37" x2="88" y2="37" class="s-l2"/></svg></td><td data-l="الرمز في المخطط">خطان بدون أقواس أو أسهم</td><td data-l="ملاحظات">لا تُفتح – فقط تسمح بالضوء</td></tr></tbody></table>
+      <div class="fig-side" style="margin-top:12px">
+        <div class="panel"><h4>ملاحظات مهمة</h4><p>يُكتب أحياناً ارتفاع النافذة من الأرض بجانب الرمز، مثل: <b class="ltr">W2 – 120x100 – H = 90 cm</b> (تعني نافذة ارتفاعها من الأرض 90 سم).</p>
+          <ul><li><b>الرمز <span class='ltr'>W2</span>:</b> <span class='ltr'>W</span> ترمز إلى <span class='ltr'>Window</span> أي نافذة. 2 هو رقم النموذج أو النوع يشير إلى أن هذه النافذة هي من النوع الثاني في جدول النوافذ، أي أن هناك أكثر من نوع (<span class='ltr'>W1, W2, W3...</span>).</li><li><b><span class='ltr'>120x100</span>:</b> يشير إلى أبعاد النافذة بوحدة السنتيمتر غالباً: 120 سم = العرض الأفقي للنافذة (<span class='ltr'>Width</span>)، 100 سم = الارتفاع العمودي للنافذة (<span class='ltr'>Height</span>).</li><li><b><span class='ltr'>H = 90 cm</span>:</b> يشير إلى ارتفاع قاعدة النافذة عن الأرض (<span class='ltr'>Height from floor</span>)، أي أن الجزء السفلي من النافذة يبعد 90 سم عن مستوى الأرض.</li></ul>
+          <p class="note-band">هذه نافذة نوعها <span class="ltr">W2</span>، عرضها 120 سم، وارتفاعها 100 سم، ومرتفعة عن الأرض 90 سم.</p></div>
+        <figure class="svg-card"><svg class="tech" viewBox="0 0 520 320" role="img" aria-label="رسم واجهة نافذة W2 بعرض 120 وارتفاع 100 وعلى ارتفاع 90 سم من الأرض">
+  <defs><pattern id="pf" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9a8f7f" stroke-width="1.3"/></pattern></defs>
+  <rect x="20" y="282" width="480" height="14" fill="url(#pf)"/><line x1="20" y1="282" x2="500" y2="282" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="190" y="57" width="160" height="133" fill="#eef4fa" stroke="#2a241c" stroke-width="3"/><line x1="270" y1="57" x2="270" y2="190" stroke="#2a241c" stroke-width="2"/>
+  <line x1="190" y1="34" x2="350" y2="34" class="d"/><line x1="190" y1="24" x2="190" y2="44" class="d"/><line x1="350" y1="24" x2="350" y2="44" class="d"/>
+  <text x="270" y="26" class="dt" text-anchor="middle">Width = 120</text>
+  <line x1="378" y1="57" x2="378" y2="190" class="d"/><line x1="368" y1="57" x2="388" y2="57" class="d"/><line x1="368" y1="190" x2="388" y2="190" class="d"/>
+  <text x="394" y="128" class="dt">Height = 100</text>
+  <line x1="150" y1="190" x2="150" y2="282" class="d"/><line x1="140" y1="190" x2="160" y2="190" class="d"/><line x1="140" y1="282" x2="160" y2="282" class="d"/>
+  <text x="140" y="242" class="dt" text-anchor="end">H = 90 cm</text>
+  <text x="270" y="312" class="cap" text-anchor="middle">W2 – 120x100 – H = 90 cm</text>
+</svg><figcaption>رسم فني: قراءة الرمز <span class="ltr">W2 – 120x100 – H = 90 cm</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="el-block" id="pl-floor">
+      <div class="el-head"><span class="num ltr">6</span><h3>أنواع رموز الأرضيات في المخططات</h3><span class="pg">ص <span class="ltr">133</span></span></div>
+      <p class="book-def">الأرضيات تُرسم في المخططات الهندسية لتوضيح نوع الخامة والتشطيب المستخدم في كل فراغ (غرفة - ممر - صالة...)، وتظهر باستخدام رموز وخطوط مميزة لكل نوع أرضية.</p>
+      <table class="btable symtable stack"><thead><tr><th>نوع الأرضية</th><th>طريقة التمثيل في الرسم</th><th>الرمز</th></tr></thead><tbody><tr><td data-l="نوع الأرضية">أرضية سيراميك</td><td data-l="طريقة التمثيل في الرسم">مربعات صغيرة متكررة</td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><line x1="22.5" y1="6" x2="22.5" y2="64" class="s-g"/><line x1="35.0" y1="6" x2="35.0" y2="64" class="s-g"/><line x1="47.5" y1="6" x2="47.5" y2="64" class="s-g"/><line x1="60.0" y1="6" x2="60.0" y2="64" class="s-g"/><line x1="72.5" y1="6" x2="72.5" y2="64" class="s-g"/><line x1="85.0" y1="6" x2="85.0" y2="64" class="s-g"/><line x1="97.5" y1="6" x2="97.5" y2="64" class="s-g"/><line x1="10" y1="17.6" x2="110" y2="17.6" class="s-g"/><line x1="10" y1="29.2" x2="110" y2="29.2" class="s-g"/><line x1="10" y1="40.8" x2="110" y2="40.8" class="s-g"/><line x1="10" y1="52.4" x2="110" y2="52.4" class="s-g"/></svg></td></tr><tr><td data-l="نوع الأرضية">أرضية خشبية (باركيه)</td><td data-l="طريقة التمثيل في الرسم">خطوط مائلة أو متقاطعة بشكل منتظم</td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><clipPath id="cpq"><rect x="10" y="6" width="100" height="58"/></clipPath><rect x="10" y="6" width="100" height="58" class="s-f"/><g clip-path="url(#cpq)"><line x1="-50" y1="64" x2="8" y2="6" class="s-g"/><line x1="-40" y1="64" x2="18" y2="6" class="s-g"/><line x1="-30" y1="64" x2="28" y2="6" class="s-g"/><line x1="-20" y1="64" x2="38" y2="6" class="s-g"/><line x1="-10" y1="64" x2="48" y2="6" class="s-g"/><line x1="0" y1="64" x2="58" y2="6" class="s-g"/><line x1="10" y1="64" x2="68" y2="6" class="s-g"/><line x1="20" y1="64" x2="78" y2="6" class="s-g"/><line x1="30" y1="64" x2="88" y2="6" class="s-g"/><line x1="40" y1="64" x2="98" y2="6" class="s-g"/><line x1="50" y1="64" x2="108" y2="6" class="s-g"/><line x1="60" y1="64" x2="118" y2="6" class="s-g"/><line x1="70" y1="64" x2="128" y2="6" class="s-g"/><line x1="80" y1="64" x2="138" y2="6" class="s-g"/><line x1="90" y1="64" x2="148" y2="6" class="s-g"/><line x1="100" y1="64" x2="158" y2="6" class="s-g"/></g></svg></td></tr><tr><td data-l="نوع الأرضية">أرضية سجاد (موكيت)</td><td data-l="طريقة التمثيل في الرسم">تعبئة منقطة أو بدون تظليل</td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><circle cx="16" cy="12" r="1.3" class="s-d"/><circle cx="16" cy="21" r="1.3" class="s-d"/><circle cx="16" cy="30" r="1.3" class="s-d"/><circle cx="16" cy="39" r="1.3" class="s-d"/><circle cx="16" cy="48" r="1.3" class="s-d"/><circle cx="16" cy="57" r="1.3" class="s-d"/><circle cx="25" cy="16" r="1.3" class="s-d"/><circle cx="25" cy="25" r="1.3" class="s-d"/><circle cx="25" cy="34" r="1.3" class="s-d"/><circle cx="25" cy="43" r="1.3" class="s-d"/><circle cx="25" cy="52" r="1.3" class="s-d"/><circle cx="25" cy="61" r="1.3" class="s-d"/><circle cx="34" cy="12" r="1.3" class="s-d"/><circle cx="34" cy="21" r="1.3" class="s-d"/><circle cx="34" cy="30" r="1.3" class="s-d"/><circle cx="34" cy="39" r="1.3" class="s-d"/><circle cx="34" cy="48" r="1.3" class="s-d"/><circle cx="34" cy="57" r="1.3" class="s-d"/><circle cx="43" cy="16" r="1.3" class="s-d"/><circle cx="43" cy="25" r="1.3" class="s-d"/><circle cx="43" cy="34" r="1.3" class="s-d"/><circle cx="43" cy="43" r="1.3" class="s-d"/><circle cx="43" cy="52" r="1.3" class="s-d"/><circle cx="43" cy="61" r="1.3" class="s-d"/><circle cx="52" cy="12" r="1.3" class="s-d"/><circle cx="52" cy="21" r="1.3" class="s-d"/><circle cx="52" cy="30" r="1.3" class="s-d"/><circle cx="52" cy="39" r="1.3" class="s-d"/><circle cx="52" cy="48" r="1.3" class="s-d"/><circle cx="52" cy="57" r="1.3" class="s-d"/><circle cx="61" cy="16" r="1.3" class="s-d"/><circle cx="61" cy="25" r="1.3" class="s-d"/><circle cx="61" cy="34" r="1.3" class="s-d"/><circle cx="61" cy="43" r="1.3" class="s-d"/><circle cx="61" cy="52" r="1.3" class="s-d"/><circle cx="61" cy="61" r="1.3" class="s-d"/><circle cx="70" cy="12" r="1.3" class="s-d"/><circle cx="70" cy="21" r="1.3" class="s-d"/><circle cx="70" cy="30" r="1.3" class="s-d"/><circle cx="70" cy="39" r="1.3" class="s-d"/><circle cx="70" cy="48" r="1.3" class="s-d"/><circle cx="70" cy="57" r="1.3" class="s-d"/><circle cx="79" cy="16" r="1.3" class="s-d"/><circle cx="79" cy="25" r="1.3" class="s-d"/><circle cx="79" cy="34" r="1.3" class="s-d"/><circle cx="79" cy="43" r="1.3" class="s-d"/><circle cx="79" cy="52" r="1.3" class="s-d"/><circle cx="79" cy="61" r="1.3" class="s-d"/><circle cx="88" cy="12" r="1.3" class="s-d"/><circle cx="88" cy="21" r="1.3" class="s-d"/><circle cx="88" cy="30" r="1.3" class="s-d"/><circle cx="88" cy="39" r="1.3" class="s-d"/><circle cx="88" cy="48" r="1.3" class="s-d"/><circle cx="88" cy="57" r="1.3" class="s-d"/><circle cx="97" cy="16" r="1.3" class="s-d"/><circle cx="97" cy="25" r="1.3" class="s-d"/><circle cx="97" cy="34" r="1.3" class="s-d"/><circle cx="97" cy="43" r="1.3" class="s-d"/><circle cx="97" cy="52" r="1.3" class="s-d"/><circle cx="97" cy="61" r="1.3" class="s-d"/><circle cx="106" cy="12" r="1.3" class="s-d"/><circle cx="106" cy="21" r="1.3" class="s-d"/><circle cx="106" cy="30" r="1.3" class="s-d"/><circle cx="106" cy="39" r="1.3" class="s-d"/><circle cx="106" cy="48" r="1.3" class="s-d"/><circle cx="106" cy="57" r="1.3" class="s-d"/></svg></td></tr><tr><td data-l="نوع الأرضية">أرضية رخام</td><td data-l="طريقة التمثيل في الرسم">خطوط غير منتظمة تمثل عروق الرخام</td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><path d="M14 20 C30 10 40 30 58 22 S88 8 106 18 M12 44 C26 36 44 54 64 42 S92 30 108 46 M30 64 C38 52 50 58 56 50" class="s-v"/></svg></td></tr><tr><td data-l="نوع الأرضية">أرضية خرسانية</td><td data-l="طريقة التمثيل في الرسم">تعبئة نقطية (<span class='ltr'>Dot Fill</span>)</td><td data-l="الرمز"><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><circle cx="12" cy="8" r="0.9" class="s-d"/><circle cx="35" cy="15" r="1.4" class="s-d"/><circle cx="58" cy="22" r="1.9" class="s-d"/><circle cx="81" cy="29" r="0.9" class="s-d"/><circle cx="104" cy="36" r="1.4" class="s-d"/><circle cx="31" cy="43" r="1.9" class="s-d"/><circle cx="54" cy="50" r="0.9" class="s-d"/><circle cx="77" cy="57" r="1.4" class="s-d"/><circle cx="100" cy="10" r="1.9" class="s-d"/><circle cx="27" cy="17" r="0.9" class="s-d"/><circle cx="50" cy="24" r="1.4" class="s-d"/><circle cx="73" cy="31" r="1.9" class="s-d"/><circle cx="96" cy="38" r="0.9" class="s-d"/><circle cx="23" cy="45" r="1.4" class="s-d"/><circle cx="46" cy="52" r="1.9" class="s-d"/><circle cx="69" cy="59" r="0.9" class="s-d"/><circle cx="92" cy="12" r="1.4" class="s-d"/><circle cx="19" cy="19" r="1.9" class="s-d"/><circle cx="42" cy="26" r="0.9" class="s-d"/><circle cx="65" cy="33" r="1.4" class="s-d"/><circle cx="88" cy="40" r="1.9" class="s-d"/><circle cx="15" cy="47" r="0.9" class="s-d"/><circle cx="38" cy="54" r="1.4" class="s-d"/><circle cx="61" cy="61" r="1.9" class="s-d"/><circle cx="84" cy="14" r="0.9" class="s-d"/><circle cx="107" cy="21" r="1.4" class="s-d"/><circle cx="34" cy="28" r="1.9" class="s-d"/><circle cx="57" cy="35" r="0.9" class="s-d"/><circle cx="80" cy="42" r="1.4" class="s-d"/><circle cx="103" cy="49" r="1.9" class="s-d"/><circle cx="30" cy="56" r="0.9" class="s-d"/><circle cx="53" cy="9" r="1.4" class="s-d"/><circle cx="76" cy="16" r="1.9" class="s-d"/><circle cx="99" cy="23" r="0.9" class="s-d"/><circle cx="26" cy="30" r="1.4" class="s-d"/><circle cx="49" cy="37" r="1.9" class="s-d"/><circle cx="72" cy="44" r="0.9" class="s-d"/><circle cx="95" cy="51" r="1.4" class="s-d"/><circle cx="22" cy="58" r="1.9" class="s-d"/><circle cx="45" cy="11" r="0.9" class="s-d"/><circle cx="68" cy="18" r="1.4" class="s-d"/><circle cx="91" cy="25" r="1.9" class="s-d"/><circle cx="18" cy="32" r="0.9" class="s-d"/><circle cx="41" cy="39" r="1.4" class="s-d"/><circle cx="64" cy="46" r="1.9" class="s-d"/><circle cx="87" cy="53" r="0.9" class="s-d"/><circle cx="14" cy="60" r="1.4" class="s-d"/><circle cx="37" cy="13" r="1.9" class="s-d"/><circle cx="60" cy="20" r="0.9" class="s-d"/><circle cx="83" cy="27" r="1.4" class="s-d"/><circle cx="106" cy="34" r="1.9" class="s-d"/><circle cx="33" cy="41" r="0.9" class="s-d"/><circle cx="56" cy="48" r="1.4" class="s-d"/><circle cx="79" cy="55" r="1.9" class="s-d"/><circle cx="102" cy="8" r="0.9" class="s-d"/><circle cx="29" cy="15" r="1.4" class="s-d"/><circle cx="52" cy="22" r="1.9" class="s-d"/><circle cx="75" cy="29" r="0.9" class="s-d"/><circle cx="98" cy="36" r="1.4" class="s-d"/><circle cx="25" cy="43" r="1.9" class="s-d"/><path d="M14 12 l4 -6 l4 6 z" class="s-t"/><path d="M45 31 l4 -6 l4 6 z" class="s-t"/><path d="M76 50 l4 -6 l4 6 z" class="s-t"/><path d="M17 23 l4 -6 l4 6 z" class="s-t"/><path d="M48 42 l4 -6 l4 6 z" class="s-t"/><path d="M79 15 l4 -6 l4 6 z" class="s-t"/><path d="M20 34 l4 -6 l4 6 z" class="s-t"/><path d="M51 53 l4 -6 l4 6 z" class="s-t"/></svg></td></tr></tbody></table>
+    </div>
+  </section>
+
+  <section class="section" id="sim">
+    <h2>محاكاة احترافية: ارسمي المخطط</h2>
+    <p class="sec-lead">ارسمي مخطط غرفة المعيشة طبقة بعد طبقة كما يرسمه المصمم: الجدران، الباب، النافذة، الأبعاد، الأرضية، ثم رموز الأثاث. اختاري الرمز الصحيح لكل طبقة.</p>
+    <div class="cad" id="cad">
+      <ol class="build-steps cad-steps" style="--cols:6"></ol>
+      <div class="build-wrap">
+        <div>
+          <div class="build-stage cad-stage">
+            <svg class="cad-svg" viewBox="0 0 1024 576" role="img" aria-label="ورقة رسم المخطط"><defs>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#dfe6ee" stroke-width="1"/></pattern>
+  <pattern id="parquet" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="16" stroke="#b9a07a" stroke-width="1.3"/></pattern>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#8c7f6b"/></pattern>
+</defs><rect width="1024" height="576" fill="#fbfcfd"/><rect width="1024" height="576" fill="url(#grid)"/><g class="cad-layers"></g></svg>
+            <img class="cad-render" src="../assets/space/art/plan-good.jpg" alt="منظور علوي للغرفة بعد التنفيذ">
+            <span class="stage-tag cad-tag">ورقة الرسم</span>
+          </div>
+          <label class="cad-mixwrap" hidden><span>المخطط</span><input type="range" class="cad-mix" min="0" max="100" value="0" aria-label="من المخطط إلى التنفيذ"><span>التنفيذ</span></label>
+        </div>
+        <aside class="tray">
+          <div class="brief cad-brief"></div>
+          <div class="opts cad-opts"></div>
+          <div class="feedback cad-feed"></div>
+          <div class="sim-bar">
+            <span class="progress cad-prog"></span>
+            <button type="button" class="hold-btn cad-compare">اضغطي مطوّلاً للمقارنة</button>
+            <button type="button" class="cad-reset">إعادة الرسم</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="activity">
+    <h2>نشاط تفاعلي إضافي</h2>
+
+    <div class="board" style="margin-top:0">
+      <h3>صنّفي العنصر حسب نوع المخطط</h3>
+      <p class="sec-lead">اختاري البطاقة، ثم اضغطي على نوع المخطط الذي يوضحه.</p>
+      <div class="cls-pool" id="cls-pool"></div>
+      <div class="cls-bins" style="grid-template-columns:repeat(3,1fr)"><button type="button" class="cls-bin" data-bin="arch"><h4>المخطط المعماري</h4><div class="got"></div></button><button type="button" class="cls-bin" data-bin="str"><h4>المخطط الإنشائي</h4><div class="got"></div></button><button type="button" class="cls-bin" data-bin="mep"><h4>المخطط الكهربائي والميكانيكي</h4><div class="got"></div></button></div>
+      <p class="sec-lead" id="cls-status" style="margin-top:10px">ابدئي باختيار بطاقة.</p>
+    </div>
+    <div class="board">
+      <h3>اربطي الرمز بنوعه</h3>
+      <p class="sec-lead">اختاري الرمز من العمود الأول، ثم اسمه.</p>
+      <div class="match match-root">
+        <div class="mcol"><button type="button" class="mbtn" data-kind="term" data-pair="swing"><svg viewBox="0 0 120 70" class="sym msym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><rect x="30" y="0" width="4" height="56" class="s-l"/><path d="M34 0 A56 56 0 0 1 90 56" class="s-a"/></svg></button><button type="button" class="mbtn" data-kind="term" data-pair="double"><svg viewBox="0 0 120 70" class="sym msym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><rect x="30" y="26" width="3" height="30" class="s-l"/><rect x="87" y="26" width="3" height="30" class="s-l"/><path d="M33 26 A30 30 0 0 1 60 56" class="s-a"/><path d="M87 26 A30 30 0 0 0 60 56" class="s-a"/></svg></button><button type="button" class="mbtn" data-kind="term" data-pair="folding"><svg viewBox="0 0 120 70" class="sym msym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><path d="M30 56 L40 40 L50 56 L60 40 L70 56 L80 40 L90 56" class="s-l2"/></svg></button><button type="button" class="mbtn" data-kind="term" data-pair="revolving"><svg viewBox="0 0 120 70" class="sym msym" role="img" aria-label="رمز"><line x1="4" y1="35" x2="26" y2="35" class="s-w"/><line x1="94" y1="35" x2="116" y2="35" class="s-w"/><circle cx="60" cy="35" r="32" class="s-a"/><line x1="60" y1="3" x2="60" y2="67" class="s-l2"/><line x1="28" y1="35" x2="92" y2="35" class="s-l2"/></svg></button><button type="button" class="mbtn" data-kind="term" data-pair="w-fixed"><svg viewBox="0 0 120 70" class="sym msym" role="img" aria-label="رمز"><rect x="4" y="28" width="112" height="14" class="s-wall"/><rect x="32" y="27" width="56" height="16" class="s-gap"/><line x1="32" y1="33" x2="88" y2="33" class="s-l2"/><line x1="32" y1="37" x2="88" y2="37" class="s-l2"/></svg></button><button type="button" class="mbtn" data-kind="term" data-pair="f-ceramic"><svg viewBox="0 0 120 70" class="sym msym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><line x1="22.5" y1="6" x2="22.5" y2="64" class="s-g"/><line x1="35.0" y1="6" x2="35.0" y2="64" class="s-g"/><line x1="47.5" y1="6" x2="47.5" y2="64" class="s-g"/><line x1="60.0" y1="6" x2="60.0" y2="64" class="s-g"/><line x1="72.5" y1="6" x2="72.5" y2="64" class="s-g"/><line x1="85.0" y1="6" x2="85.0" y2="64" class="s-g"/><line x1="97.5" y1="6" x2="97.5" y2="64" class="s-g"/><line x1="10" y1="17.6" x2="110" y2="17.6" class="s-g"/><line x1="10" y1="29.2" x2="110" y2="29.2" class="s-g"/><line x1="10" y1="40.8" x2="110" y2="40.8" class="s-g"/><line x1="10" y1="52.4" x2="110" y2="52.4" class="s-g"/></svg></button><button type="button" class="mbtn" data-kind="term" data-pair="f-carpet"><svg viewBox="0 0 120 70" class="sym msym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><circle cx="16" cy="12" r="1.3" class="s-d"/><circle cx="16" cy="21" r="1.3" class="s-d"/><circle cx="16" cy="30" r="1.3" class="s-d"/><circle cx="16" cy="39" r="1.3" class="s-d"/><circle cx="16" cy="48" r="1.3" class="s-d"/><circle cx="16" cy="57" r="1.3" class="s-d"/><circle cx="25" cy="16" r="1.3" class="s-d"/><circle cx="25" cy="25" r="1.3" class="s-d"/><circle cx="25" cy="34" r="1.3" class="s-d"/><circle cx="25" cy="43" r="1.3" class="s-d"/><circle cx="25" cy="52" r="1.3" class="s-d"/><circle cx="25" cy="61" r="1.3" class="s-d"/><circle cx="34" cy="12" r="1.3" class="s-d"/><circle cx="34" cy="21" r="1.3" class="s-d"/><circle cx="34" cy="30" r="1.3" class="s-d"/><circle cx="34" cy="39" r="1.3" class="s-d"/><circle cx="34" cy="48" r="1.3" class="s-d"/><circle cx="34" cy="57" r="1.3" class="s-d"/><circle cx="43" cy="16" r="1.3" class="s-d"/><circle cx="43" cy="25" r="1.3" class="s-d"/><circle cx="43" cy="34" r="1.3" class="s-d"/><circle cx="43" cy="43" r="1.3" class="s-d"/><circle cx="43" cy="52" r="1.3" class="s-d"/><circle cx="43" cy="61" r="1.3" class="s-d"/><circle cx="52" cy="12" r="1.3" class="s-d"/><circle cx="52" cy="21" r="1.3" class="s-d"/><circle cx="52" cy="30" r="1.3" class="s-d"/><circle cx="52" cy="39" r="1.3" class="s-d"/><circle cx="52" cy="48" r="1.3" class="s-d"/><circle cx="52" cy="57" r="1.3" class="s-d"/><circle cx="61" cy="16" r="1.3" class="s-d"/><circle cx="61" cy="25" r="1.3" class="s-d"/><circle cx="61" cy="34" r="1.3" class="s-d"/><circle cx="61" cy="43" r="1.3" class="s-d"/><circle cx="61" cy="52" r="1.3" class="s-d"/><circle cx="61" cy="61" r="1.3" class="s-d"/><circle cx="70" cy="12" r="1.3" class="s-d"/><circle cx="70" cy="21" r="1.3" class="s-d"/><circle cx="70" cy="30" r="1.3" class="s-d"/><circle cx="70" cy="39" r="1.3" class="s-d"/><circle cx="70" cy="48" r="1.3" class="s-d"/><circle cx="70" cy="57" r="1.3" class="s-d"/><circle cx="79" cy="16" r="1.3" class="s-d"/><circle cx="79" cy="25" r="1.3" class="s-d"/><circle cx="79" cy="34" r="1.3" class="s-d"/><circle cx="79" cy="43" r="1.3" class="s-d"/><circle cx="79" cy="52" r="1.3" class="s-d"/><circle cx="79" cy="61" r="1.3" class="s-d"/><circle cx="88" cy="12" r="1.3" class="s-d"/><circle cx="88" cy="21" r="1.3" class="s-d"/><circle cx="88" cy="30" r="1.3" class="s-d"/><circle cx="88" cy="39" r="1.3" class="s-d"/><circle cx="88" cy="48" r="1.3" class="s-d"/><circle cx="88" cy="57" r="1.3" class="s-d"/><circle cx="97" cy="16" r="1.3" class="s-d"/><circle cx="97" cy="25" r="1.3" class="s-d"/><circle cx="97" cy="34" r="1.3" class="s-d"/><circle cx="97" cy="43" r="1.3" class="s-d"/><circle cx="97" cy="52" r="1.3" class="s-d"/><circle cx="97" cy="61" r="1.3" class="s-d"/><circle cx="106" cy="12" r="1.3" class="s-d"/><circle cx="106" cy="21" r="1.3" class="s-d"/><circle cx="106" cy="30" r="1.3" class="s-d"/><circle cx="106" cy="39" r="1.3" class="s-d"/><circle cx="106" cy="48" r="1.3" class="s-d"/><circle cx="106" cy="57" r="1.3" class="s-d"/></svg></button><button type="button" class="mbtn" data-kind="term" data-pair="f-marble"><svg viewBox="0 0 120 70" class="sym msym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><path d="M14 20 C30 10 40 30 58 22 S88 8 106 18 M12 44 C26 36 44 54 64 42 S92 30 108 46 M30 64 C38 52 50 58 56 50" class="s-v"/></svg></button></div>
+        <div class="mcol"><button type="button" class="mbtn" data-kind="def" data-pair="double">باب مزدوج</button><button type="button" class="mbtn" data-kind="def" data-pair="swing">باب مفصلي</button><button type="button" class="mbtn" data-kind="def" data-pair="folding">باب أكورديون</button><button type="button" class="mbtn" data-kind="def" data-pair="f-ceramic">أرضية سيراميك</button><button type="button" class="mbtn" data-kind="def" data-pair="revolving">باب دوار</button><button type="button" class="mbtn" data-kind="def" data-pair="w-fixed">نافذة ثابتة</button><button type="button" class="mbtn" data-kind="def" data-pair="f-carpet">أرضية سجاد (موكيت)</button><button type="button" class="mbtn" data-kind="def" data-pair="f-marble">أرضية رخام</button></div>
+      </div>
+      <p class="sec-lead match-status" style="margin-top:12px">ابدئي باختيار رمز.</p>
+    </div>
+    <div class="board">
+      <h3>اقرئي رمز النافذة</h3>
+      <p class="sec-lead">اربطي كل جزء من الرمز W2 – 120x100 – H = 90 cm بمعناه.</p>
+      <div class="match match-root">
+        <div class="mcol"><button type="button" class="mbtn" data-kind="term" data-pair="a">W</button><button type="button" class="mbtn" data-kind="term" data-pair="b">2</button><button type="button" class="mbtn" data-kind="term" data-pair="c">120</button><button type="button" class="mbtn" data-kind="term" data-pair="d">100</button><button type="button" class="mbtn" data-kind="term" data-pair="e">H = 90 cm</button></div>
+        <div class="mcol"><button type="button" class="mbtn" data-kind="def" data-pair="d">الارتفاع العمودي للنافذة بالسنتيمتر</button><button type="button" class="mbtn" data-kind="def" data-pair="c">العرض الأفقي للنافذة بالسنتيمتر</button><button type="button" class="mbtn" data-kind="def" data-pair="b">رقم النموذج أو النوع في جدول النوافذ</button><button type="button" class="mbtn" data-kind="def" data-pair="a">ترمز إلى Window أي نافذة</button><button type="button" class="mbtn" data-kind="def" data-pair="e">ارتفاع قاعدة النافذة عن الأرض</button></div>
+      </div>
+      <p class="sec-lead match-status" style="margin-top:12px">ابدئي باختيار بطاقة من العمود الأول.</p>
+    </div>
+  </section>
+
+  <section class="section" id="quiz">
+    <h2>أسئلة واختبار قصير</h2>
+    <p class="sec-lead">عشرة أسئلة من مادة الكتاب، مع تغذية راجعة فورية.</p>
+    <div class="quiz-card" id="quiz-mount"></div>
+  </section>
+
+  <section class="section" id="summary">
+    <h2>ملخص</h2>
+    <p class="sec-lead">خريطة بصرية لقراءة ورسم المخططات كما ورد في الكتاب.</p>
+
+    <div class="mind">
+      <div><div class="cluster"><h3>المخطط</h3><ul><li>تمثيل مرسوم من منظور علوي (Top View)</li><li>المرجع الأساسي للمصمم والفنيين</li><li>فهم التوزيع · الأبعاد · نقاط القوة والضعف</li></ul></div><div class="cluster" style="margin-top:12px"><h3>أنواع المخططات</h3><ul><li>المعماري: المساحات والأبواب والنوافذ والتشطيبات والأثاث</li><li>الإنشائي: الأعمدة والجسور والأساسات</li><li>الكهربائي والميكانيكي: التمديدات والتكييف والصرف</li></ul></div></div>
+      <figure class="mind-core"><img src="../assets/plans/art/plan-cad.jpg" alt="مخطط غرفة معيشة مرسوم"><figcaption>قراءة ورسم المخططات</figcaption></figure>
+      <div><div class="cluster"><h3>قراءة المخطط</h3><ul><li>الجدار بخطين متوازيين (20 سم)</li><li>أبعاد خارجية · زوايا 90°</li></ul></div><div class="cluster" style="margin-top:12px"><h3>الرموز</h3><ul><li>الأبواب: D1 · D2 · قوس الفتح</li><li>النوافذ: W1 · W2 · W3 · H من الأرض</li><li>الأرضيات: سيراميك · باركيه · سجاد · رخام · خرسانة</li></ul></div></div>
+    </div>
+    <div class="el-strip" style="margin-top:16px" id="el-strip"></div>
+  </section>
+
+  <section class="section" id="worksheet">
+    <h2>ورقة عمل <span class="ltr">(1-3)</span></h2>
+    <p class="sec-lead ws-actions">ورقتان في صفحة <span class="ltr">A4</span> واحدة. يمكن طباعتها من المتصفح.</p>
+    <p class="ws-actions"><button type="button" class="act-btn" id="print-ws">طباعة ورقة العمل</button></p>
+    <div class="sheets-preview">
+      <article class="sheet">
+        <div class="meta"><span>الاسم: ........................</span><span>الصف: ............</span></div>
+        <h3>ورقة عمل <span class="ltr">(1-3)</span> (1): ما اسم الرمز؟</h3>
+        <p style="font-size:13px;color:#555">اكتبي اسم كل رمز تحته.</p><div class="ws-syms"><figure><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><rect x="30" y="0" width="4" height="56" class="s-l"/><path d="M34 0 A56 56 0 0 1 90 56" class="s-a"/></svg><figcaption><span class="ltr">1</span> ....................</figcaption></figure><figure><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><line x1="4" y1="56" x2="30" y2="56" class="s-w"/><line x1="90" y1="56" x2="116" y2="56" class="s-w"/><line x1="4" y1="64" x2="30" y2="64" class="s-w"/><line x1="90" y1="64" x2="116" y2="64" class="s-w"/><line x1="30" y1="56" x2="30" y2="64" class="s-w"/><line x1="90" y1="56" x2="90" y2="64" class="s-w"/><line x1="30" y1="58" x2="66" y2="58" class="s-l2"/><line x1="54" y1="62" x2="90" y2="62" class="s-l2"/><path d="M40 44h30 m-7 -5 l7 5 l-7 5" class="s-a2"/></svg><figcaption><span class="ltr">2</span> ....................</figcaption></figure><figure><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><line x1="4" y1="35" x2="26" y2="35" class="s-w"/><line x1="94" y1="35" x2="116" y2="35" class="s-w"/><circle cx="60" cy="35" r="32" class="s-a"/><line x1="60" y1="3" x2="60" y2="67" class="s-l2"/><line x1="28" y1="35" x2="92" y2="35" class="s-l2"/></svg><figcaption><span class="ltr">3</span> ....................</figcaption></figure><figure><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="4" y="28" width="112" height="14" class="s-wall"/><rect x="32" y="27" width="56" height="16" class="s-gap"/><line x1="32" y1="32" x2="66" y2="32" class="s-l2"/><line x1="54" y1="38" x2="88" y2="38" class="s-l2"/><path d="M40 16h26 m-6 -4 l6 4 l-6 4" class="s-a2"/></svg><figcaption><span class="ltr">4</span> ....................</figcaption></figure><figure><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="4" y="28" width="112" height="14" class="s-wall"/><rect x="32" y="27" width="56" height="16" class="s-gap"/><line x1="32" y1="33" x2="88" y2="33" class="s-l2"/><line x1="32" y1="37" x2="88" y2="37" class="s-l2"/></svg><figcaption><span class="ltr">5</span> ....................</figcaption></figure><figure><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><line x1="22.5" y1="6" x2="22.5" y2="64" class="s-g"/><line x1="35.0" y1="6" x2="35.0" y2="64" class="s-g"/><line x1="47.5" y1="6" x2="47.5" y2="64" class="s-g"/><line x1="60.0" y1="6" x2="60.0" y2="64" class="s-g"/><line x1="72.5" y1="6" x2="72.5" y2="64" class="s-g"/><line x1="85.0" y1="6" x2="85.0" y2="64" class="s-g"/><line x1="97.5" y1="6" x2="97.5" y2="64" class="s-g"/><line x1="10" y1="17.6" x2="110" y2="17.6" class="s-g"/><line x1="10" y1="29.2" x2="110" y2="29.2" class="s-g"/><line x1="10" y1="40.8" x2="110" y2="40.8" class="s-g"/><line x1="10" y1="52.4" x2="110" y2="52.4" class="s-g"/></svg><figcaption><span class="ltr">6</span> ....................</figcaption></figure><figure><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><clipPath id="cpq"><rect x="10" y="6" width="100" height="58"/></clipPath><rect x="10" y="6" width="100" height="58" class="s-f"/><g clip-path="url(#cpq)"><line x1="-50" y1="64" x2="8" y2="6" class="s-g"/><line x1="-40" y1="64" x2="18" y2="6" class="s-g"/><line x1="-30" y1="64" x2="28" y2="6" class="s-g"/><line x1="-20" y1="64" x2="38" y2="6" class="s-g"/><line x1="-10" y1="64" x2="48" y2="6" class="s-g"/><line x1="0" y1="64" x2="58" y2="6" class="s-g"/><line x1="10" y1="64" x2="68" y2="6" class="s-g"/><line x1="20" y1="64" x2="78" y2="6" class="s-g"/><line x1="30" y1="64" x2="88" y2="6" class="s-g"/><line x1="40" y1="64" x2="98" y2="6" class="s-g"/><line x1="50" y1="64" x2="108" y2="6" class="s-g"/><line x1="60" y1="64" x2="118" y2="6" class="s-g"/><line x1="70" y1="64" x2="128" y2="6" class="s-g"/><line x1="80" y1="64" x2="138" y2="6" class="s-g"/><line x1="90" y1="64" x2="148" y2="6" class="s-g"/><line x1="100" y1="64" x2="158" y2="6" class="s-g"/></g></svg><figcaption><span class="ltr">7</span> ....................</figcaption></figure><figure><svg viewBox="0 0 120 70" class="sym" role="img" aria-label="رمز"><rect x="10" y="6" width="100" height="58" class="s-f"/><path d="M14 20 C30 10 40 30 58 22 S88 8 106 18 M12 44 C26 36 44 54 64 42 S92 30 108 46 M30 64 C38 52 50 58 56 50" class="s-v"/></svg><figcaption><span class="ltr">8</span> ....................</figcaption></figure></div>
+        <footer>إعداد: أ. بروج م. شعيب — ثانوية سلوى - نظام المسارات</footer>
+      </article>
+      <article class="sheet">
+        <div class="meta"><span>الاسم: ........................</span><span>الصف: ............</span></div>
+        <h3>ورقة عمل <span class="ltr">(1-3)</span> (2): قراءة ورسم المخططات</h3>
+        <ol>
+          <li>المخطط هو تمثيل مرسوم لفراغ داخلي يُرسم من منظور ................ .</li>
+          <li>يُرسم الجدار بـ ................ ، والمسافة بينهما تساوي ................ .</li>
+          <li>اذكري عنصرين من عناصر المخطط الإنشائي: ................ ، ................</li>
+          <li>D1 = ................ ، D2 = ................</li>
+          <li>اشرحي الرمز <span class="ltr">W3 – 180x120 – H = 80 cm</span>: ......................................................</li>
+        </ol>
+        <p><b>ارسمي</b> في المربع رمز باب مفصلي يفتح إلى الداخل، ورمز نافذة جرارة.</p>
+        <div class="ws-box"></div>
+        <footer>إعداد: أ. بروج م. شعيب — ثانوية سلوى - نظام المسارات</footer>
+      </article>
+    </div>
+  </section>
+
+  <nav class="chapter-nav" aria-label="فصول الكتاب">
+    <span>دروس الكتاب:</span>
+    <a href='/chapters/history-intro'><i class="ltr">1</i> مقدمة وتاريخ التصميم الداخلي</a>
+    <a href='/chapters/design-elements'><i class="ltr">2</i> عناصر التصميم الداخلي</a>
+    <a href='/chapters/principles'><i class="ltr">3</i> مبادئ التصميم الداخلي</a>
+    <a href='/chapters/finishes'><i class="ltr">4</i> المواد والخامات في التشطيب</a>
+    <a href='/chapters/color'><i class="ltr">5</i> اللون في التصميم الداخلي</a>
+    <a href='/chapters/styles'><i class="ltr">6</i> أنماط التصميم الداخلي</a>
+    <a href='/chapters/kuwaiti-heritage'><i class="ltr">7</i> التراث الكويتي والتصميم الداخلي</a>
+    <a href='/chapters/space-planning'><i class="ltr">8</i> توزيع الفراغ وتحليل المساحات</a>
+    <a aria-current='page' href='/chapters/plans'><i class="ltr">9</i> قراءة ورسم المخططات</a>
+    <a href='/chapters/furniture-symbols'><i class="ltr">10</i> رموز الأثاث</a>
+    <a href='/plan'>خطة توزيع المنهج</a>
+    <a href='/'>الصفحة الرئيسية</a>
+  </nav>
+
+  <footer class="site-foot">
+    <img src="../assets/img/logo.png" width="48" height="49" alt="ثانوية سلوى بنات">
+    <p><span>منهج المسارات</span> · <span>إعداد أ. بروج م. شعيب</span></p>
+  </footer>
+
+  <script src="../assets/js/plans-data.js"></script>
+  <script src="../assets/js/chapter.js"></script>
+  <script src="../assets/js/plans.js"></script>
+</body>
+</html>
